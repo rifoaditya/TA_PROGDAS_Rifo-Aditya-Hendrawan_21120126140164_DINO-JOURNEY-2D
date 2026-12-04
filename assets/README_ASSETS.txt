@@ -1,0 +1,1 @@
+Folder aset Dino Journey 2D. Salin file gambar dino_0.png sampai dino_5.png ke folder ini. Audio opsional: buat folder audio lalu letakkan wild_west_theme.wav, jump.wav, coin.wav, hit.wav, dan game_over.wav di dalamnya. Game tetap dapat berjalan tanpa audio; jika gambar Dino belum tersedia, game memakai karakter fallback sederhana.
